@@ -104,7 +104,8 @@
     @media (min-width:980px){.nav-wrap{height:78px}.menu-toggle{display:none}.site-nav{position:static;display:flex;align-items:center;gap:18px;padding:0;border:0;background:transparent;box-shadow:none;opacity:1;visibility:visible;transform:none}.site-nav>a:not(.button){padding:5px;color:#111;font-size:.88rem}.floating-wa{display:flex;width:auto;height:56px;padding:0 19px;border-radius:999px}}
     @media (min-width:1180px){.listing-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
     @media (hover:hover){.button:hover,.floating-wa:hover{transform:translateY(-2px)}.card{transition:transform .2s,box-shadow .2s}.listing-card:hover{transform:translateY(-4px);box-shadow:0 22px 55px rgba(0,0,0,.12)}}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;scroll-behavior:auto!important}}
-  </style>
+  .listing-card{position:relative}.listing-view-link::after{content:"";position:absolute;inset:0;z-index:1}.listing-enquire-link{position:relative;z-index:2}.listing-card:has(.listing-view-link:focus-visible){outline:3px solid currentColor;outline-offset:2px}.listing-view-link[href*="/agent/"]{font-size:clamp(.55rem,1.55vw,.8rem)}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to listings</a>
@@ -145,8 +146,8 @@
                 <li><strong>1,760 sqft</strong><span>Land size</span></li>
               </ul>
               <div class="listing-actions">
-                <a class="button button-outline listing-view-link" href="https://www.propertyguru.com.my/property-listing/langkap-taman-pertama-double-storey-for-sale-for-sale-by-kelvin-foo-60022548" target="_blank" rel="noopener noreferrer">View Listing</a>
-                <a class="button listing-enquire-link" href="https://wa.me/60167258223?text=Hi%20Kelvin%2C%20I%27m%20interested%20in%20this%20property%3A%0ATaman%20Pertama%2C%20Langkap%0APrice%3A%20RM%20250%2C000%0APropertyGuru%3A%20https%3A%2F%2Fwww.propertyguru.com.my%2Fproperty-listing%2Flangkap-taman-pertama-double-storey-for-sale-for-sale-by-kelvin-foo-60022548" target="_blank" rel="noopener noreferrer">Enquire Now</a>
+                <a class="button button-outline listing-view-link" href="https://www.edgeprop.my/agent/109301/kelvin-foo" target="_blank" rel="noopener noreferrer">EdgeProp Profile</a>
+                <a class="button listing-enquire-link" href="https://wa.me/60167258223?text=Hi%20Kelvin%2C%20I%27m%20interested%20in%20this%20property%3A%0ATaman%20Pertama%2C%20Langkap%0APrice%3A%20RM%20250%2C000" target="_blank" rel="noopener noreferrer">Enquire Now</a>
               </div>
             </div>
           </article>
