@@ -174,6 +174,10 @@
 .listing-location{margin:4px 0;color:var(--muted);font-size:.76rem}.listing-card h3{overflow-wrap:anywhere}
 .listing-card{position:relative}.listing-card-link{text-decoration:none;color:inherit}.listing-card-link::after{position:absolute;inset:0;content:""}.listing-card:has(.listing-card-link:focus-visible){outline:3px solid currentColor;outline-offset:2px}.listing-dimensions{font-size:.78rem;color:var(--muted,#595959);margin:6px 0 0}.listing-card .price{margin-bottom:0}
 .listing-rooms{font-size:.78rem;margin:4px 0 0;color:var(--muted,#595959)}
+/* Single-column listings */
+.listing-grid{grid-template-columns:minmax(0,1fr);gap:16px}
+.listing-card .listing-image-wrap{aspect-ratio:16/9}
+@media (min-width:700px){.listing-card{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr)}.listing-card .listing-body{justify-content:center;padding:24px}.listing-card .listing-image-wrap{min-width:0}}
 </style>
   <!-- EDIT: Keep this schema aligned with the visible agent and FAQ content. -->
   <script type="application/ld+json">
