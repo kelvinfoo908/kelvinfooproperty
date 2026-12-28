@@ -273,6 +273,12 @@ body {
 .hero-area-links a:hover, .hero-area-links a:focus-visible { background: #ac0016; color: #fff; }
 .hero-area-links span { font-size: 1.1em; }
 @media (min-width: 900px) { .hero-area-links { justify-content: flex-start; } }
+
+.hero-language { display: block; margin-top: 4px; }
+@media (max-width: 699px) {
+  .hero .portrait-wrap { width: 185px; height: 215px; }
+  body:has(.hero .hero-area-links) .floating-wa:not(.is-past-hero) { display: none; }
+}
 </style>
   <!-- EDIT: Keep this schema aligned with the visible agent and FAQ content. -->
   <script type="application/ld+json">
@@ -379,9 +385,9 @@ body {
           <!-- EDIT -->
           <p class="eyebrow">Real Estate Negotiator · REN63933</p>
           <!-- EDIT -->
-          <h1>Kelvin Foo</h1>
+          <h1>Kelvin Foo <span lang="zh-Hans">阿文</span></h1>
           <!-- EDIT -->
-          <p class="hero-intro">I help first-home buyers, families and investors make clear, confident decisions when buying or selling landed properties. Browse Teluk Intan Property and Kampar Property listings, including Teluk Intan For Sale, Teluk Intan Rumah Dijual, Kampar For Sale and Kampar Rumah Dijual options. 中文服务：安顺房地产、安顺出售、金宝房地产及金宝出售。</p>
+          <p class="hero-intro">I help buyers and sellers with landed properties in Teluk Intan, Langkap and Kampar. <span class="hero-language" lang="zh-Hans">提供中文房地产买卖咨询。</span></p>
           <!-- EDIT -->
           <p class="hero-areas-label" id="hero-area-label">Browse listings by area</p>
           <nav class="hero-area-links" aria-labelledby="hero-area-label">
@@ -989,6 +995,14 @@ body {
     loanModeButtons.forEach(button=>button.addEventListener('click',()=>setLoanDownpaymentMode(button.dataset.downpaymentMode)));
     updateLoanCalculator();
     /* HOME_LOAN_CALCULATOR_JS_END */    document.querySelector('#year').textContent=new Date().getFullYear();
+    const homeHero = document.querySelector('#home');
+    const floatingWhatsApp = document.querySelector('.floating-wa');
+    if (homeHero && floatingWhatsApp && 'IntersectionObserver' in window) {
+      const heroObserver = new IntersectionObserver(([entry]) => {
+        floatingWhatsApp.classList.toggle('is-past-hero', entry.boundingClientRect.bottom <= 0);
+      });
+      heroObserver.observe(homeHero);
+    }
   </script>
 </body>
 </html>
