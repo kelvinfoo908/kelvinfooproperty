@@ -237,6 +237,36 @@ body {
 }
 
 
+
+/* Keep listing cards compact on wider screens. */
+@media (min-width: 980px) {
+  .listing-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+  .listing-grid .listing-card {
+    display: flex;
+    flex-direction: column;
+  }
+  .listing-grid .listing-image-wrap {
+    width: 100%;
+    aspect-ratio: 16 / 9;
+  }
+  .listing-grid .listing-card .listing-body {
+    flex: 1;
+    justify-content: flex-start;
+    padding: 16px 18px;
+  }
+  .listing-grid .listing-card h3,
+  .listing-grid .listing-card .price {
+    font-size: 1.25rem;
+  }
+}
+@media (min-width: 1200px) {
+  .listing-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
 </style>
   <!-- EDIT: Keep this schema aligned with the visible agent and FAQ content. -->
   <script type="application/ld+json">
