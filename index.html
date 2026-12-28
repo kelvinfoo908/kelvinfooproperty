@@ -267,6 +267,12 @@ body {
     grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
+
+.hero-area-links { display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 8px; }
+.hero-area-links a { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 8px 12px; border: 1px solid #ac0016; border-radius: 8px; color: #910013; background: #fff; font-size: .86rem; font-weight: 700; text-decoration: none; }
+.hero-area-links a:hover, .hero-area-links a:focus-visible { background: #ac0016; color: #fff; }
+.hero-area-links span { font-size: 1.1em; }
+@media (min-width: 900px) { .hero-area-links { justify-content: flex-start; } }
 </style>
   <!-- EDIT: Keep this schema aligned with the visible agent and FAQ content. -->
   <script type="application/ld+json">
@@ -377,9 +383,13 @@ body {
           <!-- EDIT -->
           <p class="hero-intro">I help first-home buyers, families and investors make clear, confident decisions when buying or selling landed properties. Browse Teluk Intan Property and Kampar Property listings, including Teluk Intan For Sale, Teluk Intan Rumah Dijual, Kampar For Sale and Kampar Rumah Dijual options. 中文服务：安顺房地产、安顺出售、金宝房地产及金宝出售。</p>
           <!-- EDIT -->
-          <p class="hero-areas-label">Focused areas</p>
-          <!-- EDIT -->
-          <p class="hero-areas">Teluk Intan, Langkap &amp; Kampar</p>
+          <p class="hero-areas-label" id="hero-area-label">Browse listings by area</p>
+          <nav class="hero-area-links" aria-labelledby="hero-area-label">
+            <!-- EDIT: Area names and listing page links. -->
+            <a href="/teluk-intan-property/">Teluk Intan <span aria-hidden="true">›</span></a>
+            <a href="/langkap-property/">Langkap <span aria-hidden="true">›</span></a>
+            <a href="/kampar-property/">Kampar <span aria-hidden="true">›</span></a>
+          </nav>
           <div class="hero-actions" aria-label="Contact Kelvin Foo">
             <!-- EDIT: Phone number. -->
             <a class="button" href="tel:+60167258223">Call Now</a>
